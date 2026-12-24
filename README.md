@@ -2,7 +2,7 @@
 
 # Hi there, I'm Vimal 👋
 
-**Full-Stack Web Developer · Building practical apps with React, Node.js & MongoDB**
+**Flutter & Full-Stack Developer · Building mobile & web apps with Flutter, Dart, React, Node.js & MongoDB**
 
 [![GitHub Profile](https://img.shields.io/badge/GitHub-Vimal2420-181717?style=for-the-badge&logo=github)](https://github.com/Vimal2420)
 <!-- Uncomment and update once you want these public:
@@ -17,13 +17,18 @@
 
 ### About Me
 
-- Building full-stack JavaScript applications with **React**, **Node.js / Express**, and **MongoDB**.
+- Building cross-platform mobile apps with **Flutter** & **Dart**, and full-stack web apps with **React**, **Node.js / Express**, and **MongoDB**.
 - Exploring **real-time backends** (Socket.IO), **authentication & security** (JWT, behavioral biometrics), and **user-focused web apps**.
 - Currently improving my projects with clean documentation, testing, and deployments.
 
 ---
 
 ### Tech Stack
+
+**Mobile**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 
 **Frontend**
 
