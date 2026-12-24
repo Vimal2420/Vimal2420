@@ -17,7 +17,7 @@
 
 ### About Me
 
-- Building cross-platform mobile apps with **Flutter** & **Dart**, and full-stack web apps with **React**, **Node.js / Express**, and **MongoDB**.
+- Building cross-platform mobile apps with **Flutter** & **Dart**, and full-stack web apps with **React**, **Node.js / Express**, **MongoDB**, and deploying on **Render**.
 - Exploring **real-time backends** (Socket.IO), **authentication & security** (JWT, behavioral biometrics), and **user-focused web apps**.
 - Currently improving my projects with clean documentation, testing, and deployments.
 
@@ -46,7 +46,7 @@
 ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
-**Tools & Services**
+**Tools & Deployment**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
