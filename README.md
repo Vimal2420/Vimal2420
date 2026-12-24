@@ -4,7 +4,7 @@
 
 **Flutter & Full-Stack Developer · Building mobile & web apps with Flutter, Dart, React, Node.js & MongoDB**
 
-[![GitHub Profile](https://img.shields.io/badge/GitHub-Vimal2420-181717?style=for-the-badge&logo=github)](https://github.com/Vimal2420)
+<!-- [![GitHub Profile](https://img.shields.io/badge/GitHub-Vimal2420-181717?style=for-the-badge&logo=github)](https://github.com/Vimal2420)-->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vimal%20Vijayan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vimalvijayan2024/)
 [![Instagram](https://img.shields.io/badge/Instagram-__viimal-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_viimal/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vimalvijayan242005@gmail.com)
